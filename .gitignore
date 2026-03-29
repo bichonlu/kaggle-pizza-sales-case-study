@@ -1,0 +1,31 @@
+# Generated artifacts
+reports/figures/*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg-info
+dist/
+build/
+.eggs/
+.ruff_cache/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/

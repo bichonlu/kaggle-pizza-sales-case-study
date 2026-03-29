@@ -1,0 +1,4 @@
+model,MAE,RMSE,MAE %
+Baseline,1.8,2.33,36.2
+Ridge (Fourier),2.05,2.61,41.4
+SARIMA,1.85,2.39,37.2
